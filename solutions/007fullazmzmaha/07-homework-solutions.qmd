@@ -290,7 +290,7 @@ mod <- aov(GPA ~ Award, data = survey_df)
 pander::pander(anova(mod))
 ```
 
-a. $H_0: \mu_{academy} = \mu_{nobel} = \mu_{olympic}$
+a. $H_0: \mu_{academy} = \mu_{nobel} = \mu_{olympic}$, where $\mu_{academy}$ is the true mean GPA of all students who would prefer to win an academy award.
 
 $H_a:$ at least one of the mean GPAs is different OR there is an association between `award` preference and `gpa`.
 
