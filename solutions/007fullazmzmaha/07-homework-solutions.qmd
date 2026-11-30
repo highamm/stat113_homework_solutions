@@ -471,6 +471,3 @@ g. Confidence interval or hypothesis test for a slope.
 
 <br>
 
-__Exercise 8__. The answers to your the reflection prompts will vary but you should receive full credit if you answer each question and you do so in 2-3 sentences for each question.
-
-<br>
